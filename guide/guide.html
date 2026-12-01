@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <title>СВОБОДНЫЙ ДОМ — справка и план на 7 дней</title>
+  <style>
+    :root { --bg:#12141a; --card:#1a1d25; --line:#2a2e3a; --fg:#e8e6e1; --dim:#9aa0ac; --red:#c42828; }
+    * { box-sizing: border-box; }
+    body { margin:0; background:var(--bg); color:var(--fg); font:14px/1.6 system-ui,sans-serif; }
+    main { max-width: 860px; margin: 0 auto; padding: 28px 20px 60px; }
+    h1 { font-size: 22px; letter-spacing:.5px; }
+    h1 .red { color: var(--red); }
+    h2 { color: var(--red); letter-spacing:1px; margin-top: 34px; }
+    table { width:100%; border-collapse: collapse; margin: 12px 0; }
+    th,td { border:1px solid var(--line); padding:8px 10px; text-align:left; vertical-align:top; font-size:13px; }
+    th { background:#20242e; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; margin:14px 0; }
+    .hint { color: var(--dim); font-size: 12px; }
+    .btn { background:#232732; color:var(--fg); border:1px solid var(--line); border-radius:8px; padding:8px 14px; font:inherit; cursor:pointer; margin:4px 6px 4px 0; }
+    .btn:hover { border-color: var(--red); }
+    li { margin: 4px 0; }
+    code { background:#20242e; padding:1px 6px; border-radius:6px; font-size:12px; }
+    .day { display:flex; gap:10px; margin:8px 0; }
+    .day .n { color:var(--red); font-weight:700; min-width:64px; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>СВОБОДНЫЙ ДОМ <span class="red">— Автономия Браузера</span> · v<span id="ver">…</span></h1>
+  <p class="hint">Один корпус семьи: щит (трекеры + cname + реклама + виджеты) · интегратор авто-списков · паузы и ПКМ · многоликость вкладок · GPC · стирание данных · экспорты. Local-first: без аккаунта, сервера и телеметрии.</p>
+
+  <h2>1 · Установка (Chromium MV3)</h2>
+  <div class="card">
+    <ol>
+      <li>Распакуйте папку <b>целиком</b> в постоянное место (например <code>C:\FREE-HOUSE\</code>).</li>
+      <li>Откройте <code>chrome://extensions</code> (или edge://, opera://, brave://, vivaldi://).</li>
+      <li>Включите <b>«Режим разработчика»</b> → <b>«Загрузить распакованное»</b> → выберите папку.</li>
+      <li>Закрепите иконку (значок-пазл → булавка). Счётчик заблокированных появится на иконке сам.</li>
+    </ol>
+    <p class="hint">Целевое семейство: Chrome, Edge, Opera, Яндекс.Браузер, Brave, Vivaldi (ПК); Kiwi / Edge Canary / Samsung Internet 28+ (Android). Firefox-сборка отдельным манифестом не входит в v1 — граница честно заявлена.</p>
+  </div>
+
+  <h2>2 · Матрица модулей</h2>
+  <table>
+    <tr><th>Модуль</th><th>Что делает</th><th>По умолчанию</th></tr>
+    <tr><td>ЩИТ</td><td>Статика 108 доменов тирами: трекеры 48, cname 16 (базовый) + реклама 30, виджеты 14 (строгий). Счётчик на иконке — <code>displayActionCountAsBadgeText</code>.</td><td><b>Базовый, включён</b></td></tr>
+    <tr><td>АВТО-СПИСКИ</td><td>Интегратор: живой забор hosts/домен-списков из сети, парсинг, дедуп против статики, бюджет 20 000 динамических правил, синк по alarms каждые 6 ч. Честные счётчики: домены / пропущенные строки / обрезанные.</td><td>Выключен до первого слова (сеть — по явному разрешению)</td></tr>
+    <tr><td>ПАУЗЫ И ПКМ</td><td>Пауза сайта 1 ч / навсегда (allowAllRequests по initiatorDomains, истечение через alarms). Всё продублировано в контекстном меню страницы.</td><td>По кнопке / ПКМ</td></tr>
+    <tr><td>МНОГОЛИКОСТЬ</td><td>Личная банка куки на вкладку: DNR-сессии переписывают <code>Cookie</code> (пусто без банки, своё — в своей), входящие <code>Set-Cookie</code> ловятся наблюдателем. Сессия закрывается вручную или со вкладкой.</td><td>По кнопке на вкладке</td></tr>
+    <tr><td>GPC</td><td><code>Sec-GPC: 1</code> на всех запросах (modifyHeaders через сессию). Разрешение «все сайты» запрашивается только при включении.</td><td>Выключен</td></tr>
+    <tr><td>СТИРАНИЕ</td><td>cookies, localStorage, IndexedDB, Cache Storage, Service Workers — по origin. Разлогинивает — потому кнопка с подтверждением.</td><td>По кнопке / ПКМ</td></tr>
+    <tr><td>ЭКСПОРТ</td><td>Все домены щита (статика + динамика) в форматы NextDNS / Pi-hole / uBlock Origin / hosts.</td><td>По кнопке ниже</td></tr>
+  </table>
+
+  <h2>3 · Экспорт щита (DNS-уровень: NextDNS / Pi-hole / uBO / hosts)</h2>
+  <div class="card">
+    <p>Браузер закрывает прямые обращения; замаскированные CNAME-хосты закрывает DNS-уровень — выгружайте туда.</p>
+    <button class="btn" id="exp-nextdns">NextDNS</button>
+    <button class="btn" id="exp-pihole">Pi-hole</button>
+    <button class="btn" id="exp-ubo">uBlock Origin</button>
+    <button class="btn" id="exp-hosts">hosts</button>
+    <p class="hint" id="exp-note">…</p>
+  </div>
+
+  <h2>4 · Авто-списки: источники и лицензии</h2>
+  <table>
+    <tr><th>Источник</th><th>Формат</th><th>Лицензия</th></tr>
+    <tr><td>StevenBlack hosts (базовый)</td><td>hosts</td><td>MIT © StevenBlack и контрибьюторы</td></tr>
+    <tr><td>Peter Lowe: adservers</td><td>hosts</td><td>свободное использование с указанием источника (pgl.yoyo.org)</td></tr>
+    <tr><td>anudeepND blacklist: adservers</td><td>hosts</td><td>MIT © anudeepND</td></tr>
+  </table>
+  <p class="hint">Парсер читает только чистые домены (hosts / <code>||домен^</code> / голый домен); всё прочее (urlFilter с путями, regex, косметика) честно уходит в «пропущенные» — в v1 без косметики, граница заявлена.</p>
+
+  <h2>5 · Честные границы</h2>
+  <ul class="hint">
+    <li>Не защита от fingerprinting и не анонимайзер — без измерений не заявляем.</li>
+    <li>Многоликость v1: <code>document.cookie</code> страницы видит реальное хранилище (JS-слой не изолирован); httpOnly-флаги входящих кук не сохраняются.</li>
+    <li>Регистрируемый домен — по последним двум лейблам (без Public Suffix List): <code>*.co.uk</code> считается целиком.</li>
+    <li>Косметика (скрытие элементов) не входит в v1 — только сетевой блок по доменам.</li>
+    <li><code>getMatchedRules</code> работает только у распакованных расширений (ограничение Chrome); счётчик на иконке работает всегда.</li>
+    <li>Серверные счётчики лимитов сообщений отсюда не убрать.</li>
+  </ul>
+
+  <h2>6 · План цифрового самоосвобождения на 7 дней</h2>
+  <div class="card">
+    <div class="day"><span class="n">День 1</span><span>Установить корпус. Базовый режим включён сам. Посмотреть счётчик на иконке — сколько домов уже колется.</span></div>
+    <div class="day"><span class="n">День 2</span><span>Включить авто-списки (кнопка запросит сеть). Проверить статусы источников — каждый жив или честно отказался.</span></div>
+    <div class="day"><span class="n">День 3</span><span>Выгрузить hosts-экспорт в DNS-уровень (Pi-hole/NextDNS) — закрыть CNAME-клоакинг за пределами браузера.</span></div>
+    <div class="day"><span class="n">День 4</span><span>Пройти по соцсетям и картам — что сломалось. Сломанное — в паузу на 1 час, не в отказ от щита.</span></div>
+    <div class="day"><span class="n">День 5</span><span>Стереть данные у главных сборщиков (ПКМ → «Стереть данные сайта»), разлогиниться и перелогиниться чисто.</span></div>
+    <div class="day"><span class="n">День 6</span><span>Отказ от обучения: в аккаунтах поисковиков и соцсетей отключить персонализацию и рекламные профили.</span></div>
+    <div class="day"><span class="n">День 7</span><span>Итог: включить Строгий режим. Домен, который жалуется чаще трёх раз за неделю — в «никогда не блокировать» осознанно, по слову, а не по умолчанию.</span></div>
+  </div>
+
+  <h2>7 · FAQ</h2>
+  <div class="card">
+    <p><b>Сайт сломался.</b> ПКМ → «Пауза щита на этом сайте (1 час)». Не сломался — значит виноват был щит, а не сайт.</p>
+    <p><b>Счётчик не растёт.</b> Он считает только сторонние запросы (thirdParty). Проверьте режим: Выключен — счётчик молчит.</p>
+    <p><b>Список на вкладке пуст.</b> Если это упакованное расширение — ограничение Chrome (<code>getMatchedRules</code>). Счётчик на иконке работает всегда.</p>
+    <p><b>Авто-списки красные.</b> Источник недоступен или сеть не выдана. Дом не роняет щит: статика живёт без сети.</p>
+    <p><b>Хочу другой браузер.</b> Firefox-манифест — отдельная сборка; в v1 граница честно заявлена.</p>
+  </div>
+
+  <p class="hint" style="margin-top:40px">MIT. Имена источников и лицензии — в разделе 4. Тело собрано по слову КЛЮЧНИКА: «ОДИН РАБОЧИЙ».</p>
+</main>
+<script src="guide.js"></script>
+</body>
+</html>

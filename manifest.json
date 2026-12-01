@@ -1,0 +1,41 @@
+{
+  "manifest_version": 3,
+  "name": "СВОБОДНЫЙ ДОМ — Автономия Браузера",
+  "short_name": "СВОБОДНЫЙ ДОМ",
+  "version": "1.0.1",
+  "minimum_chrome_version": "121",
+  "description": "Один корпус семьи: щит 108 доменов (вкл. CNAME-клоакинг) + интегратор авто-списков на автомате + паузы и ПКМ + многоликость вкладок + GPC + стирание данных + экспорты. Local-first: без аккаунта, сервера и телеметрии.",
+  "permissions": [
+    "storage",
+    "unlimitedStorage",
+    "declarativeNetRequest",
+    "declarativeNetRequestFeedback",
+    "alarms",
+    "browsingData",
+    "activeTab",
+    "tabs",
+    "contextMenus",
+    "cookies",
+    "webRequest",
+    "scripting"
+  ],
+  "optional_host_permissions": ["<all_urls>"],
+  "action": {
+    "default_title": "СВОБОДНЫЙ ДОМ",
+    "default_popup": "popup/popup.html"
+  },
+  "options_page": "guide/guide.html",
+  "background": {
+    "service_worker": "service-worker.js",
+    "type": "module"
+  },
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "declarative_net_request": {
+    "rule_resources": [
+      { "id": "trackers", "enabled": true,  "path": "rules/trackers.json" },
+      { "id": "cname",    "enabled": true,  "path": "rules/cname.json" },
+      { "id": "ads",      "enabled": false, "path": "rules/ads.json" },
+      { "id": "widgets",  "enabled": false, "path": "rules/widgets.json" }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+# ДОМ-СТРАЖ СВОБОДНОГО ДОМА — «на автомате».
+# Шрам семьи не повторён: триггер ПРАВИЛЬНЫЙ — branches: [main]
+# (у free-man 0.2.2 он был мёртв: «branches: ain]», push в main не зажигал стража).
+name: dom-guard
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  schedule:
+    - cron: '17 4 * * 1'   # понедельник 04:17 UTC — еженедельная приёмка
+  workflow_dispatch: {}     # ручной пуск по явному слову
+
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Синтаксис всех JS
+        run: |
+          set -e
+          for f in service-worker.js modules/*.js popup/popup.js guide/guide.js; do
+            node --check "$f"
+            echo "  PASS $f"
+          done
+
+      - name: Биекция правил (domains.json -> rules/*.json)
+        run: python3 tools/build_rules.py
+
+      - name: Юнит-свидетель логики
+        run: node tools/tests.mjs
+
+      - name: Манифест-страж
+        run: python3 tools/manifest_lint.py

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+  <title>СВОБОДНЫЙ ДОМ</title>
+</head>
+<body>
+  <header>
+    <div class="logo"></div>
+    <div>
+      <h1>СВОБОДНЫЙ ДОМ</h1>
+      <div class="sub">Автономия браузера · local-first</div>
+    </div>
+  </header>
+
+  <section class="card">
+    <h2>ЩИТ</h2>
+    <div class="modes" id="modes">
+      <button data-mode="off"    class="mode">Выключен</button>
+      <button data-mode="basic"  class="mode">Базовый</button>
+      <button data-mode="strict" class="mode">Строгий</button>
+    </div>
+    <div class="row hint" id="mode-hint"></div>
+
+    <div class="row">
+      <span>Этот домен:</span>
+      <button id="pause-1h"   class="mini">Пауза 1 ч</button>
+      <button id="pause-forever" class="mini">Навсегда</button>
+      <button id="unpause"    class="mini">Снять</button>
+    </div>
+    <div class="row">
+      <span>Стирание:</span>
+      <button id="wipe" class="mini warn">Стереть данные сайта</button>
+    </div>
+
+    <h3>Заблокировано на вкладке</h3>
+    <div id="tab-domains" class="domains">…</div>
+    <button id="copy-list" class="mini">Копировать список</button>
+  </section>
+
+  <section class="card">
+    <h2>АВТО-СПИСКИ <span class="chip" id="lists-chip"></span></h2>
+    <div id="lists-status" class="hint">…</div>
+    <div class="row">
+      <button id="lists-enable" class="mini">Включить (запрос сети)</button>
+      <button id="lists-sync"   class="mini">Обновить сейчас</button>
+      <button id="lists-disable" class="mini warn">Выключить</button>
+    </div>
+    <div id="lists-sources" class="sources"></div>
+  </section>
+
+  <section class="card">
+    <h2>МНОГОЛИКОСТЬ <span class="chip" id="iso-chip"></span></h2>
+    <div class="hint">Личная банка куки на вкладку: входящие и исходящие куки этой вкладки живут в её банке. Граница: document.cookie страницы видит реальное хранилище.</div>
+    <div class="row">
+      <button id="iso-start" class="mini">Открыть сессию на вкладке</button>
+      <button id="iso-stop"  class="mini warn">Закрыть</button>
+    </div>
+    <div id="iso-list"></div>
+  </section>
+
+  <section class="card">
+    <h2>АВТОНОМИЯ</h2>
+    <div class="row">
+      <label class="switch"><input type="checkbox" id="gpc"><span>Sec-GPC: 1 — «не продавать мои данные»</span></label>
+    </div>
+    <div class="row spread">
+      <button id="open-guide" class="mini">📖 План на 7 дней</button>
+      <span class="ver" id="ver"></span>
+    </div>
+  </section>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

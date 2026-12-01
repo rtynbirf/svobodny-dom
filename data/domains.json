@@ -1,0 +1,758 @@
+[
+ {
+  "id": 101,
+  "domain": "2mdn.net",
+  "tier": "ads",
+  "owner": "Google",
+  "category": "реклама"
+ },
+ {
+  "id": 1,
+  "domain": "2o7.net",
+  "tier": "trackers",
+  "owner": "Adobe/Oracle/Comscore",
+  "category": "профилирование"
+ },
+ {
+  "id": 102,
+  "domain": "33across.com",
+  "tier": "ads",
+  "owner": "Рекламные биржи",
+  "category": "реклама"
+ },
+ {
+  "id": 201,
+  "domain": "adjust.com",
+  "tier": "widgets",
+  "owner": "Атрибуция и виджеты",
+  "category": "ломает сайты чаще"
+ },
+ {
+  "id": 103,
+  "domain": "adnxs.com",
+  "tier": "ads",
+  "owner": "Рекламные биржи",
+  "category": "реклама"
+ },
+ {
+  "id": 2,
+  "domain": "ads.linkedin.com",
+  "tier": "trackers",
+  "owner": "LinkedIn",
+  "category": "пиксель"
+ },
+ {
+  "id": 3,
+  "domain": "adservice.google.com",
+  "tier": "trackers",
+  "owner": "Google",
+  "category": "аналитика"
+ },
+ {
+  "id": 104,
+  "domain": "adsrvr.org",
+  "tier": "ads",
+  "owner": "Рекламные биржи",
+  "category": "реклама"
+ },
+ {
+  "id": 4,
+  "domain": "alb.reddit.com",
+  "tier": "trackers",
+  "owner": "Соцсети",
+  "category": "пиксель"
+ },
+ {
+  "id": 105,
+  "domain": "amazon-adsystem.com",
+  "tier": "ads",
+  "owner": "Рекламные биржи",
+  "category": "реклама"
+ },
+ {
+  "id": 5,
+  "domain": "amplitude.com",
+  "tier": "trackers",
+  "owner": "Аналитические платформы",
+  "category": "аналитика"
+ },
+ {
+  "id": 6,
+  "domain": "analytics.tiktok.com",
+  "tier": "trackers",
+  "owner": "TikTok",
+  "category": "пиксель"
+ },
+ {
+  "id": 7,
+  "domain": "analytics.twitter.com",
+  "tier": "trackers",
+  "owner": "X (Twitter)",
+  "category": "пиксель"
+ },
+ {
+  "id": 8,
+  "domain": "app-measurement.com",
+  "tier": "trackers",
+  "owner": "Google",
+  "category": "аналитика"
+ },
+ {
+  "id": 202,
+  "domain": "appsflyer.com",
+  "tier": "widgets",
+  "owner": "Атрибуция и виджеты",
+  "category": "ломает сайты чаще"
+ },
+ {
+  "id": 9,
+  "domain": "bat.bing.com",
+  "tier": "trackers",
+  "owner": "Microsoft",
+  "category": "пиксель"
+ },
+ {
+  "id": 106,
+  "domain": "bidswitch.net",
+  "tier": "ads",
+  "owner": "Рекламные биржи",
+  "category": "реклама"
+ },
+ {
+  "id": 203,
+  "domain": "branch.io",
+  "tier": "widgets",
+  "owner": "Атрибуция и виджеты",
+  "category": "ломает сайты чаще"
+ },
+ {
+  "id": 10,
+  "domain": "browser-intake-datadoghq.com",
+  "tier": "trackers",
+  "owner": "Sentry/Datadog/прочие",
+  "category": "ошибки и сессии"
+ },
+ {
+  "id": 11,
+  "domain": "browser-intake-datadoghq.eu",
+  "tier": "trackers",
+  "owner": "Sentry/Datadog/прочие",
+  "category": "ошибки и сессии"
+ },
+ {
+  "id": 12,
+  "domain": "bugsnag.com",
+  "tier": "trackers",
+  "owner": "Sentry/Datadog/прочие",
+  "category": "ошибки и сессии"
+ },
+ {
+  "id": 107,
+  "domain": "casalemedia.com",
+  "tier": "ads",
+  "owner": "Рекламные биржи",
+  "category": "реклама"
+ },
+ {
+  "id": 13,
+  "domain": "clarity.ms",
+  "tier": "trackers",
+  "owner": "Microsoft",
+  "category": "пиксель"
+ },
+ {
+  "id": 204,
+  "domain": "cloudflareinsights.com",
+  "tier": "widgets",
+  "owner": "Атрибуция и виджеты",
+  "category": "ломает сайты чаще"
+ },
+ {
+  "id": 14,
+  "domain": "connect.facebook.net",
+  "tier": "trackers",
+  "owner": "Meta",
+  "category": "пиксель"
+ },
+ {
+  "id": 108,
+  "domain": "criteo.com",
+  "tier": "ads",
+  "owner": "Рекламные биржи",
+  "category": "реклама"
+ },
+ {
+  "id": 109,
+  "domain": "criteo.net",
+  "tier": "ads",
+  "owner": "Рекламные биржи",
+  "category": "реклама"
+ },
+ {
+  "id": 15,
+  "domain": "ct.pinterest.com",
+  "tier": "trackers",
+  "owner": "Соцсети",
+  "category": "пиксель"
+ },
+ {
+  "id": 16,
+  "domain": "datadoghq.com",
+  "tier": "trackers",
+  "owner": "Sentry/Datadog/прочие",
+  "category": "ошибки и сессии"
+ },
+ {
+  "id": 17,
+  "domain": "datadoghq.eu",
+  "tier": "trackers",
+  "owner": "Sentry/Datadog/прочие",
+  "category": "ошибки и сессии"
+ },
+ {
+  "id": 18,
+  "domain": "demdex.net",
+  "tier": "trackers",
+  "owner": "Adobe/Oracle/Comscore",
+  "category": "профилирование"
+ },
+ {
+  "id": 19,
+  "domain": "doubleclick.net",
+  "tier": "trackers",
+  "owner": "Google",
+  "category": "аналитика"
+ },
+ {
+  "id": 20,
+  "domain": "everesttech.net",
+  "tier": "trackers",
+  "owner": "Adobe/Oracle/Comscore",
+  "category": "профилирование"
+ },
+ {
+  "id": 21,
+  "domain": "fullstory.com",
+  "tier": "trackers",
+  "owner": "Аналитические платформы",
+  "category": "аналитика"
+ },
+ {
+  "id": 22,
+  "domain": "google-analytics.com",
+  "tier": "trackers",
+  "owner": "Google",
+  "category": "аналитика"
+ },
+ {
+  "id": 110,
+  "domain": "googleadservices.com",
+  "tier": "ads",
+  "owner": "Google",
+  "category": "реклама"
+ },
+ {
+  "id": 111,
+  "domain": "googlesyndication.com",
+  "tier": "ads",
+  "owner": "Google",
+  "category": "реклама"
+ },
+ {
+  "id": 23,
+  "domain": "googletagmanager.com",
+  "tier": "trackers",
+  "owner": "Google",
+  "category": "аналитика"
+ },
+ {
+  "id": 24,
+  "domain": "googletagservices.com",
+  "tier": "trackers",
+  "owner": "Google",
+  "category": "аналитика"
+ },
+ {
+  "id": 112,
+  "domain": "gumgum.com",
+  "tier": "ads",
+  "owner": "Рекламные биржи",
+  "category": "реклама"
+ },
+ {
+  "id": 25,
+  "domain": "heapanalytics.com",
+  "tier": "trackers",
+  "owner": "Аналитические платформы",
+  "category": "аналитика"
+ },
+ {
+  "id": 26,
+  "domain": "hotjar.com",
+  "tier": "trackers",
+  "owner": "Аналитические платформы",
+  "category": "аналитика"
+ },
+ {
+  "id": 205,
+  "domain": "intercom.io",
+  "tier": "widgets",
+  "owner": "Атрибуция и виджеты",
+  "category": "ломает сайты чаще"
+ },
+ {
+  "id": 206,
+  "domain": "intercomcdn.com",
+  "tier": "widgets",
+  "owner": "Атрибуция и виджеты",
+  "category": "ломает сайты чаще"
+ },
+ {
+  "id": 27,
+  "domain": "log.byteoversea.com",
+  "tier": "trackers",
+  "owner": "TikTok",
+  "category": "пиксель"
+ },
+ {
+  "id": 28,
+  "domain": "mcs.tiktok.com",
+  "tier": "trackers",
+  "owner": "TikTok",
+  "category": "пиксель"
+ },
+ {
+  "id": 113,
+  "domain": "media.net",
+  "tier": "ads",
+  "owner": "Рекламные биржи",
+  "category": "реклама"
+ },
+ {
+  "id": 29,
+  "domain": "mixpanel.com",
+  "tier": "trackers",
+  "owner": "Аналитические платформы",
+  "category": "аналитика"
+ },
+ {
+  "id": 30,
+  "domain": "moatads.com",
+  "tier": "trackers",
+  "owner": "Adobe/Oracle/Comscore",
+  "category": "профилирование"
+ },
+ {
+  "id": 31,
+  "domain": "nr-data.net",
+  "tier": "trackers",
+  "owner": "Sentry/Datadog/прочие",
+  "category": "ошибки и сессии"
+ },
+ {
+  "id": 32,
+  "domain": "omtrdc.net",
+  "tier": "trackers",
+  "owner": "Adobe/Oracle/Comscore",
+  "category": "профилирование"
+ },
+ {
+  "id": 207,
+  "domain": "onesignal.com",
+  "tier": "widgets",
+  "owner": "Атрибуция и виджеты",
+  "category": "ломает сайты чаще"
+ },
+ {
+  "id": 114,
+  "domain": "openx.net",
+  "tier": "ads",
+  "owner": "Рекламные биржи",
+  "category": "реклама"
+ },
+ {
+  "id": 115,
+  "domain": "outbrain.com",
+  "tier": "ads",
+  "owner": "Рекламные биржи",
+  "category": "реклама"
+ },
+ {
+  "id": 116,
+  "domain": "pagead2.googlesyndication.com",
+  "tier": "ads",
+  "owner": "Google",
+  "category": "реклама"
+ },
+ {
+  "id": 33,
+  "domain": "posthog.com",
+  "tier": "trackers",
+  "owner": "Аналитические платформы",
+  "category": "аналитика"
+ },
+ {
+  "id": 117,
+  "domain": "pubmatic.com",
+  "tier": "ads",
+  "owner": "Рекламные биржи",
+  "category": "реклама"
+ },
+ {
+  "id": 34,
+  "domain": "quantserve.com",
+  "tier": "trackers",
+  "owner": "Adobe/Oracle/Comscore",
+  "category": "профилирование"
+ },
+ {
+  "id": 118,
+  "domain": "rubiconproject.com",
+  "tier": "ads",
+  "owner": "Рекламные биржи",
+  "category": "реклама"
+ },
+ {
+  "id": 35,
+  "domain": "scorecardresearch.com",
+  "tier": "trackers",
+  "owner": "Adobe/Oracle/Comscore",
+  "category": "профилирование"
+ },
+ {
+  "id": 36,
+  "domain": "sc-static.net",
+  "tier": "trackers",
+  "owner": "Соцсети",
+  "category": "пиксель"
+ },
+ {
+  "id": 37,
+  "domain": "segment.com",
+  "tier": "trackers",
+  "owner": "Аналитические платформы",
+  "category": "аналитика"
+ },
+ {
+  "id": 38,
+  "domain": "segment.io",
+  "tier": "trackers",
+  "owner": "Аналитические платформы",
+  "category": "аналитика"
+ },
+ {
+  "id": 39,
+  "domain": "sentry.io",
+  "tier": "trackers",
+  "owner": "Sentry/Datadog/прочие",
+  "category": "ошибки и сессии"
+ },
+ {
+  "id": 119,
+  "domain": "sharethrough.com",
+  "tier": "ads",
+  "owner": "Рекламные биржи",
+  "category": "реклама"
+ },
+ {
+  "id": 120,
+  "domain": "smartadserver.com",
+  "tier": "ads",
+  "owner": "Рекламные биржи",
+  "category": "реклама"
+ },
+ {
+  "id": 40,
+  "domain": "snap.licdn.com",
+  "tier": "trackers",
+  "owner": "LinkedIn",
+  "category": "пиксель"
+ },
+ {
+  "id": 41,
+  "domain": "static.ads-twitter.com",
+  "tier": "trackers",
+  "owner": "X (Twitter)",
+  "category": "пиксель"
+ },
+ {
+  "id": 121,
+  "domain": "taboola.com",
+  "tier": "ads",
+  "owner": "Рекламные биржи",
+  "category": "реклама"
+ },
+ {
+  "id": 122,
+  "domain": "teads.tv",
+  "tier": "ads",
+  "owner": "Рекламные биржи",
+  "category": "реклама"
+ },
+ {
+  "id": 42,
+  "domain": "tr.snapchat.com",
+  "tier": "trackers",
+  "owner": "Соцсети",
+  "category": "пиксель"
+ },
+ {
+  "id": 123,
+  "domain": "yieldmo.com",
+  "tier": "ads",
+  "owner": "Рекламные биржи",
+  "category": "реклама"
+ },
+ {
+  "id": 43,
+  "domain": "plausible.io",
+  "tier": "trackers",
+  "owner": "Plausible Labs",
+  "category": "аналитика"
+ },
+ {
+  "id": 44,
+  "domain": "chartbeat.com",
+  "tier": "trackers",
+  "owner": "Chartbeat",
+  "category": "аналитика"
+ },
+ {
+  "id": 45,
+  "domain": "snowplow.io",
+  "tier": "trackers",
+  "owner": "Snowplow",
+  "category": "сбор событий"
+ },
+ {
+  "id": 46,
+  "domain": "crazyegg.com",
+  "tier": "trackers",
+  "owner": "Crazy Egg",
+  "category": "тепловые карты"
+ },
+ {
+  "id": 47,
+  "domain": "mouseflow.com",
+  "tier": "trackers",
+  "owner": "Mouseflow",
+  "category": "записи сессий"
+ },
+ {
+  "id": 48,
+  "domain": "inspectlet.com",
+  "tier": "trackers",
+  "owner": "Inspectlet",
+  "category": "записи сессий"
+ },
+ {
+  "id": 124,
+  "domain": "adform.net",
+  "tier": "ads",
+  "owner": "Adform",
+  "category": "реклама"
+ },
+ {
+  "id": 125,
+  "domain": "adroll.com",
+  "tier": "ads",
+  "owner": "AdRoll",
+  "category": "ретаргетинг"
+ },
+ {
+  "id": 126,
+  "domain": "adition.com",
+  "tier": "ads",
+  "owner": "Adition (WPP)",
+  "category": "реклама"
+ },
+ {
+  "id": 127,
+  "domain": "sonobi.com",
+  "tier": "ads",
+  "owner": "Sonobi",
+  "category": "реклама"
+ },
+ {
+  "id": 128,
+  "domain": "bkrtx.com",
+  "tier": "ads",
+  "owner": "BloomReach",
+  "category": "реклама"
+ },
+ {
+  "id": 129,
+  "domain": "indexww.com",
+  "tier": "ads",
+  "owner": "Index Exchange",
+  "category": "реклама"
+ },
+ {
+  "id": 130,
+  "domain": "zedo.com",
+  "tier": "ads",
+  "owner": "Zedo",
+  "category": "реклама"
+ },
+ {
+  "id": 208,
+  "domain": "tawk.to",
+  "tier": "widgets",
+  "owner": "Tawk.to",
+  "category": "чат сайта"
+ },
+ {
+  "id": 209,
+  "domain": "zdassets.com",
+  "tier": "widgets",
+  "owner": "Zendesk",
+  "category": "чат сайта"
+ },
+ {
+  "id": 210,
+  "domain": "crisp.chat",
+  "tier": "widgets",
+  "owner": "Crisp",
+  "category": "чат сайта"
+ },
+ {
+  "id": 211,
+  "domain": "drift.com",
+  "tier": "widgets",
+  "owner": "Drift",
+  "category": "чат сайта"
+ },
+ {
+  "id": 212,
+  "domain": "disqus.com",
+  "tier": "widgets",
+  "owner": "Disqus",
+  "category": "комментарии"
+ },
+ {
+  "id": 213,
+  "domain": "uservoice.com",
+  "tier": "widgets",
+  "owner": "UserVoice",
+  "category": "обратная связь"
+ },
+ {
+  "id": 214,
+  "domain": "olark.com",
+  "tier": "widgets",
+  "owner": "Olark",
+  "category": "чат сайта"
+ },
+ {
+  "id": 301,
+  "domain": "adobedc.net",
+  "tier": "cname",
+  "owner": "Adobe",
+  "category": "аналитика и аудитории (edge-сбор)"
+ },
+ {
+  "id": 302,
+  "domain": "dnsdelegation.io",
+  "tier": "cname",
+  "owner": "Adobe Audience Manager",
+  "category": "DNS-delegation аудиторий"
+ },
+ {
+  "id": 303,
+  "domain": "at-o.net",
+  "tier": "cname",
+  "owner": "AT Internet",
+  "category": "аналитика"
+ },
+ {
+  "id": 304,
+  "domain": "tagcommander.com",
+  "tier": "cname",
+  "owner": "Commanders Act",
+  "category": "диспетчер тегов"
+ },
+ {
+  "id": 305,
+  "domain": "actonservice.com",
+  "tier": "cname",
+  "owner": "Act-On",
+  "category": "маркетинг-автоматизация"
+ },
+ {
+  "id": 306,
+  "domain": "actonsoftware.com",
+  "tier": "cname",
+  "owner": "Act-On",
+  "category": "маркетинг-автоматизация"
+ },
+ {
+  "id": 307,
+  "domain": "ebis.ne.jp",
+  "tier": "cname",
+  "owner": "Transcosmos (EBiS)",
+  "category": "аналитика"
+ },
+ {
+  "id": 308,
+  "domain": "a8.net",
+  "tier": "cname",
+  "owner": "A8.net",
+  "category": "affiliate-трекинг"
+ },
+ {
+  "id": 309,
+  "domain": "adocean.pl",
+  "tier": "cname",
+  "owner": "AdOcean",
+  "category": "реклама"
+ },
+ {
+  "id": 310,
+  "domain": "storetail.io",
+  "tier": "cname",
+  "owner": "Storetail (Criteo)",
+  "category": "ритейл-медиа"
+ },
+ {
+  "id": 311,
+  "domain": "dataunlocker.com",
+  "tier": "cname",
+  "owner": "DataUnlocker",
+  "category": "анти-адблок прокси"
+ },
+ {
+  "id": 312,
+  "domain": "ad-shield.cc",
+  "tier": "cname",
+  "owner": "Ad-Shield",
+  "category": "анти-адблок / реклама"
+ },
+ {
+  "id": 313,
+  "domain": "datafa.st",
+  "tier": "cname",
+  "owner": "Datafast",
+  "category": "веб-аналитика"
+ },
+ {
+  "id": 314,
+  "domain": "1p-data.co",
+  "tier": "cname",
+  "owner": "First-party данные",
+  "category": "сбор через CNAME"
+ },
+ {
+  "id": 315,
+  "domain": "greylabeldelivery.com",
+  "tier": "cname",
+  "owner": "ESP delivery",
+  "category": "email-трекинг"
+ },
+ {
+  "id": 316,
+  "domain": "aquaplatform.com",
+  "tier": "cname",
+  "owner": "Aqua Platform",
+  "category": "аналитика"
+ }
+]
