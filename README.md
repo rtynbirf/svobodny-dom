@@ -1,4 +1,24 @@
+<!--ФОРЖ:МУЗА:НАЧАЛО-->
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/rtynbirf/svobodny-dom@main/repo-muse.svg" width="100%" alt="Муза svobodny-dom: мастерская КУЗНЯ · FORGE, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
+  <br/>
+  <img src="https://cdn.jsdelivr.net/gh/rtynbirf/svobodny-dom@main/forge-divider.svg" width="62%" alt="делитель мастерской КУЗНЯ · FORGE" />
+</div>
+<!--ФОРЖ:МУЗА:КОНЕЦ-->
+
+<!--ФОРЖ:ПАСПОРТ:НАЧАЛО-->
+<div align="center">
+  <img src="revo-page.svg" width="100%" alt="РЕВО-паспорт страницы svobodny-dom в каноне ORNAMENTAL MYTHO-REALISM: орнаментальная решётка, медальон-миф, строение файлов, лексикон — по фактическому контенту" />
+</div>
+
+| ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
+|---:|---:|---:|---|---:|
+| 38 | 9 | 9 | 2026-12-02 | 0 |
+<!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
 # СВОБОДНЫЙ ДОМ — Автономия Браузера v1.0.1 (Chrome MV3, Chrome 121+)
+
+<p align="center"><img src="https://cdn.jsdelivr.net/gh/rtynbirf/svobodny-dom@main/.github/social-preview.png" alt="svobodny-dom" width="100%"></p>
 
 Один корпус, собранный из семьи: щит `free-man` (свежие 108 доменов, вкл. CNAME-клоакинг)
 + интегратор авто-списков (идея КОМБАЙНА, проверенная практика) + многоликость вкладок
@@ -60,3 +80,5 @@
 Все четыре двери поднимает CI (`.github/workflows/rules.yml`) — триггер правильный: `[main]`.
 
 MIT. Рода: free-man 0.2.2 · КОМБАЙН 4.0.1 · Multi-Login 1.0.0 — красная нить семьи, свёрнутая в один корпус.
+
+<!--ФОРЖ:ПОДВАЛ-->
