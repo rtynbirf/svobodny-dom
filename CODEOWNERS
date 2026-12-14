@@ -1,0 +1,3 @@
+# CODEOWNERS тела «svobodny-dom» — владельцы обязательны к ревью
+*       @rtynbirf
+/.github/  @rtynbirf
