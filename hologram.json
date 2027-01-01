@@ -2,7 +2,7 @@
  "hologram": 1,
  "root": "05393409d291731dbd910eddfe4e16fec33ece40a1f7596a123db6d32aaa96de",
  "n": 95,
- "storage": 89,
+ "storage": 61,
  "r": 3,
  "self": {
   "name": "svobodny-dom",
@@ -400,10 +400,22 @@
    "cluster": ""
   },
   {
+   "name": "domovoy-ritual",
+   "desc": "Ритуал дома как конечный автомат: поработал → сделал → убрал за собой. S0-покой гарантирован. FSM: устав + исполняемый автомат (stdlib-only).",
+   "lang": "Python",
+   "cluster": "SWARM"
+  },
+  {
    "name": "domovoy-tweaker",
    "desc": "ДОМОВОЙ / MEGA=TWEAKER — Windows tweaker as a state, not an event: change ledger, drift sentinel, per-feature undo, effect verification. PowerShell prototype.",
    "lang": "PowerShell",
    "cluster": "OS"
+  },
+  {
+   "name": "fond-host",
+   "desc": "CORS-хост минус-фонда дома (Н-10 · ADR-0007): Pages отдаёт ACAO:* для лестницы WebAudio плееров",
+   "lang": "Python",
+   "cluster": ""
   },
   {
    "name": "meta-layer-kit",
